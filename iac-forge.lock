@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "generator": {
+    "name": "iac-forge",
+    "version": "0.2.3"
+  },
+  "rows": [
+    {
+      "backend": "pulumi",
+      "spec": {
+        "name": "ed7443b558bf.yaml",
+        "blake3": "495640d52c0ff04ef82fac384c2aa96ae73ffc2c18642d38f434732b263ec152"
+      },
+      "ir": "e6e3849f91714c034fa89e8932ae56d10b51d807d957e6004e677649d7b3e7ff",
+      "output": "2df157812b53fb9f52b85d4d9a8cd27b66ff2c6d047aa147674ed170718b8313",
+      "files": {
+        "schema.json": "c9294bbe5fa0f8c9f54303e5e84120733e152b853415af4eeb414a711c42511b"
+      }
+    }
+  ]
+}

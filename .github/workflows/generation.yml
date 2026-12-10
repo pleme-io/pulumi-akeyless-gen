@@ -1,0 +1,14 @@
+name: generation
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+jobs:
+  check:
+    uses: pleme-io/substrate/.github/workflows/cargo-ci.yml@main
+    with:
+      runner: ubuntu-latest
+      fmt-check: false
+      nix-tests: false
+    secrets: inherit
