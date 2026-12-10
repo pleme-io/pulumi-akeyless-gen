@@ -2,7 +2,7 @@
   "schema": 1,
   "generator": {
     "name": "iac-forge",
-    "version": "0.2.3"
+    "version": "0.2.6"
   },
   "rows": [
     {

@@ -1817,11 +1817,11 @@
         "substrate": "substrate"
       },
       "locked": {
-        "lastModified": 1796865994,
-        "narHash": "sha256-7ubeF2aUgb81eXeXl7vvJ77OZpAYAtUbAB96X4CKLr8=",
+        "lastModified": 1796884504,
+        "narHash": "sha256-fFlNU81Of01k1NhVruKDFj22+qPK6t1KgBWUoG/k4qQ=",
         "owner": "pleme-io",
         "repo": "iac-forge-cli",
-        "rev": "ada539a8e2442c69dbd4b0c5559efc7652d3c88c",
+        "rev": "2ec93322ac00e91c360af4bbf55d7bfa5206becb",
         "type": "github"
       },
       "original": {
